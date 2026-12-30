@@ -1,0 +1,9 @@
+{
+  "name": "L9IRCH X",
+  "short_name": "L9IRCH X",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050706",
+  "theme_color": "#050706",
+  "icons": []
+}
